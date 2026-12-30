@@ -12,7 +12,7 @@ About 208 MB, with an installer. Windows 10 or 11. A plain ZIP without an instal
 
 An endless road full of traffic. Pass close, stay upright: the closer and faster you pass, the more it counts. Ride at dusk or at night, when your headlight and the lamps are all the light there is. Choose dry or rain, and how much traffic.
 
-Hold F for a wheelie: real balance, no trick button.
+Hold Left Ctrl for a wheelie: real balance, no trick button.
 
 ## Time Trial (beta)
 
@@ -43,7 +43,7 @@ Three big ones and a 600 with its own lists, medals and ghosts. Each bike has it
 
 - Automatic, manual, or manual with a clutch; keyboard or gamepad
 - Look around with the mouse or the right stick
-- Field of view from 70 to 90 degrees; hide the speed for your clips
+- Field of view from 70 to 90 degrees; speedo blur for your clips
 - Your own music while you ride, from a folder you choose
 - Four graphics presets, from Low to Ultra
 
