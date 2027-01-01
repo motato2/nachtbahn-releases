@@ -1,6 +1,6 @@
 # NACHTBAHN
 
-A motorcycle ride on the autobahn, at dusk or at night, dry or in the rain, seen through the rider's eyes. For Windows.
+A motorcycle ride on the autobahn, at dusk or at night, dry or in the rain, seen through the rider's eyes. For Windows, with betas for Linux and Mac (Apple Silicon).
 
 ![The view over the handlebars at dusk](ride.jpg)
 
@@ -8,7 +8,7 @@ A motorcycle ride on the autobahn, at dusk or at night, dry or in the rain, seen
 
 Once, with every update. Dusk, night and rain, four bikes, five courses, and mods: your own paint and sounds, a Workshop full of sliders, and code for everything else.
 
-Some players with AMD graphics cards have had crashes. I'm working on it. If the game doesn't run on your PC, message me and I'll refund you.
+Earlier versions crashed on some AMD graphics cards. The game now starts more carefully there; if yours still crashes, tell me. If the game doesn't run on your PC, message me and I'll refund you.
 
 ### [Installer for everybody who has the game](https://github.com/motato2/nachtbahn-releases/releases/latest/download/NachtbahnSetup.exe)
 
@@ -20,6 +20,8 @@ About 208 MB, Windows 10 or 11. The game needs a pass:
 ## Free Ride
 
 An endless road full of traffic. Pass close, stay upright: the closer and faster you pass, the more it counts. Ride at dusk or at night, when your headlight and the lamps are all the light there is. Choose dry or rain, and how much traffic.
+
+Or ride The Island: a mountain road by the sea, no traffic, no clock, no end.
 
 Hold Left Ctrl for a wheelie: real balance, no trick button.
 
@@ -39,7 +41,7 @@ Five courses against the clock. Medals: Bronze, Silver, Gold and Master. A ghost
 
 ## Four bikes in two classes
 
-Three big ones and a 600 with its own lists, medals and ghosts. Each bike has its own cockpit, engine and sound. Choose one in the garage, and choose what hangs on the key.
+Three big ones and a 600 with its own lists, medals and ghosts. Each bike has its own cockpit, engine and sound. Choose one in the garage, and there also what hangs on the key and what the rider wears.
 
 ![The garage](garage.jpg)
 
@@ -52,7 +54,7 @@ Three big ones and a 600 with its own lists, medals and ghosts. Each bike has it
 
 - Automatic, manual, or manual with a clutch; keyboard or gamepad
 - Look around with the mouse or the right stick
-- Field of view from 70 to 90 degrees; speedo blur for your clips
+- Six camera presets and three of your own, up to 105 degrees wide; speedo blur for your clips
 - Your own music while you ride, from a folder you choose
 - Four graphics presets, from Low to Ultra
 
@@ -76,6 +78,7 @@ Three big ones and a 600 with its own lists, medals and ghosts. Each bike has it
 | A / D | lean |
 | Space | rear brake |
 | Left Ctrl | wheelie |
+| X | next camera |
 | T | tuck in or sit up |
 | Mouse | look around |
 | L | high beam at night |
